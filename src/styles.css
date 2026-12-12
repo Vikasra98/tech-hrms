@@ -1,0 +1,191 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ─── Tech Refresh Solution HRMS Design Tokens ──────────────────────────────── */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  /* Custom status colors */
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  --radius: 0.75rem;
+  /* Tech Refresh Solution Navy-Blue palette */
+  --background: oklch(0.985 0.005 250);      /* #F8FAFD */
+  --foreground: oklch(0.20 0.035 260);       /* #0F172A Deep Slate */
+  --card: oklch(1 0 0);                      /* #FFFFFF */
+  --card-foreground: oklch(0.20 0.035 260);  /* #0F172A */
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.20 0.035 260);
+  --primary: oklch(0.24 0.065 260);          /* #172554 Executive Navy */
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.96 0.015 250);        /* Soft blue-gray */
+  --secondary-foreground: oklch(0.24 0.065 260);
+  --muted: oklch(0.965 0.01 250);
+  --muted-foreground: oklch(0.50 0.03 250);  /* #64748B */
+  --accent: oklch(0.96 0.02 250);
+  --accent-foreground: oklch(0.24 0.065 260);
+  --destructive: oklch(0.55 0.22 25);        /* Crisp Crimson */
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.92 0.01 250);            /* #E2E8F0 */
+  --input: oklch(0.92 0.01 250);
+  --ring: oklch(0.48 0.15 260);              /* #2563EB Brand Blue */
+  --chart-1: oklch(0.48 0.15 260);           /* Brand Blue */
+  --chart-2: oklch(0.58 0.14 175);           /* Soft Teal */
+  --chart-3: oklch(0.68 0.16 65);            /* Honey Amber */
+  --chart-4: oklch(0.58 0.16 145);           /* Emerald */
+  --chart-5: oklch(0.55 0.16 290);           /* Royal Purple */
+  --sidebar: oklch(0.14 0.04 260);           /* Deep Obsidian Navy */
+  --sidebar-foreground: oklch(0.92 0.015 250);
+  --sidebar-primary: oklch(0.50 0.17 260);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.22 0.05 260);
+  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --sidebar-border: oklch(0.22 0.035 260);
+  --sidebar-ring: oklch(0.50 0.17 260);
+  /* Rich status colors */
+  --success: oklch(0.58 0.16 145);
+  --success-foreground: oklch(0.98 0.02 145);
+  --warning: oklch(0.68 0.16 65);
+  --warning-foreground: oklch(0.25 0.08 65);
+  --info: oklch(0.50 0.16 250);
+  --info-foreground: oklch(0.98 0.01 250);
+}
+
+.dark {
+  /* Minimal fallback */
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* ─── Premium Glassmorphism & Soft Colors ───────────────────────────────────── */
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: oklch(0.82 0.01 250);
+    border-radius: 9999px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background-color: oklch(0.70 0.02 250);
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(226, 232, 240, 0.85);
+    box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.04), 0 2px 6px -1px rgba(15, 23, 42, 0.02);
+  }
+
+  .glass-card-elevated {
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -2px rgba(15, 23, 42, 0.03);
+  }
+
+  .mesh-gradient-bg {
+    background-color: #f8fafc;
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(37, 99, 235, 0.05) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, rgba(14, 165, 233, 0.05) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(99, 102, 241, 0.04) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, rgba(16, 185, 129, 0.03) 0px, transparent 50%);
+  }
+
+  .login-mesh-bg {
+    background-color: #0b1329;
+    background-image: 
+      radial-gradient(at 15% 20%, rgba(37, 99, 235, 0.22) 0px, transparent 55%),
+      radial-gradient(at 85% 15%, rgba(99, 102, 241, 0.20) 0px, transparent 50%),
+      radial-gradient(at 50% 85%, rgba(14, 165, 233, 0.15) 0px, transparent 60%);
+  }
+
+  .sidebar-gradient-bg {
+    background: linear-gradient(180deg, #0b132b 0%, #101c3d 50%, #0a1124 100%);
+  }
+}
+
+@media print {
+  [data-sidebar="sidebar"],
+  [data-slot="sidebar"],
+  header {
+    display: none !important;
+  }
+
+  main {
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+}

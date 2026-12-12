@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1792996537514,
+      "tag": "0000_hrms_foundation_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1792996568283,
+      "tag": "0001_hrms_attendance_leave_payroll",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1792996593817,
+      "tag": "0002_hrms_inventory_recruitment",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1793076984648,
+      "tag": "0003_hrms_notifications_audit_guards",
+      "breakpoints": true
+    }
+  ]
+}
